@@ -35,4 +35,7 @@
 * MVC
 
 ## Arkkitehtuurit
+
 ## Integraatiot
+
+## Oppimisympäristö ja -menetelmät
