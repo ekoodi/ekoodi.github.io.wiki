@@ -3,7 +3,8 @@
 ## Orientaatio
 
 ## Ohjelmoinninperusteet
-### C#/Tools
+* C#/Tools
+
 ## Ohjelmistotuotanto
 * Devops
 * SCRUM
@@ -30,8 +31,8 @@
 ## Menetelmät
 * UML
 * Suunnittelumallit
-** Kerrosarkkitehtuuri
-** MVC
+* Kerrosarkkitehtuuri
+* MVC
 
 ## Arkkitehtuurit
 ## Integraatiot
