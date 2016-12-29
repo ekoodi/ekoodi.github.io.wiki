@@ -1,0 +1,30 @@
+# Tervetuloa ekoodi-ohjelmointikoulutuksen Wikiin!
+
+## Orientaatio
+
+## Ohjelmoinninperusteet
+### C#/Tools
+## Ohjelmistotuotanto
+* Devops
+* SCRUM
+
+## Esityskerros 
+* Webteknologiat, HTML5, CSS, JavaScript
+* Webkehitystyökalut
+* Angular 2
+* Integroituminen taustapalveluihin, REST/JSON
+
+## Sovellus- ja liiketoimintakerros 
+* ASP.NET/MVC, NET.CORE 1
+* Node.js
+* REST -rajapinta
+
+## Tiedonhallintakerros ja tietokannat
+* DB (SQL Server, MySQL)
+
+## Työkalut
+* JIRA, 
+* GIT
+* Wiki
+
+
