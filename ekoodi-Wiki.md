@@ -27,4 +27,11 @@
 * GIT
 * Wiki
 
+## Menetelmät
+* UML
+* Suunnittelumallit
+** Kerrosarkkitehtuuri
+** MVC
 
+## Arkkitehtuurit
+## Integraatiot
