@@ -1,6 +1,6 @@
 # Tervetuloa ekoodi-ohjelmointikoulutuksen Wikiin!
 
-## Orientaatio
+## Hallintomalli
 
 ## Ohjelmoinninperusteet
 * C#/Tools
