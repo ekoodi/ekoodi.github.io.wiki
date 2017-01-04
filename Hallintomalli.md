@@ -9,6 +9,15 @@ Periaatteet ovat lakeja ja käytännöt pykäliä :)
 
 Periaatteet määrittelevät 3K00D1-ohjelman johtavat ajatukset ja perussäännöt.     
 
+## Ajattele, Tutki ja "Älä jää juumiin"
+
+@TODO
+Ajattele: miksi, kuinka on mahdollista...
+
+Tutki, tutki ja nalysoi uusia mahdollisuuksia, tekniikoita...
+
+"Älä jää jumiin": älä tyydy vanhoihin ratkaisumalleihin. Pitkässä juoksussa kangistut -> Ajattele
+
 ## Toimintaympäristö
 
 Toimintaympäristö määrittelee 3K00D1-ohjelman vaikuttavat tekijät ja ajurit. Toimintaympäristö määritellään analysoimalla ohjelmistoalaa seuraavien sidosryhmien näkökulmasta:
