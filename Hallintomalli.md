@@ -9,7 +9,7 @@ Periaatteet ovat lakeja ja käytännöt pykäliä :)
 
 Periaatteet määrittelevät 3K00D1-ohjelman johtavat ajatukset ja perussäännöt.     
 
-## Ajattele, Tutki ja "Älä jää juumiin"
+## Ajattele, Tutki ja "Älä jää jumiin"
 
 @TODO
 Ajattele: miksi, kuinka on mahdollista...
