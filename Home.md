@@ -23,7 +23,7 @@
 ## Tiedonhallintakerros ja tietokannat
 * DB (SQL Server, MySQL)
 
-## Työkalut
+## [Työvälineet](Työvälineet)
 * JIRA, 
 * GIT
 * Wiki
