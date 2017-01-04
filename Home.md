@@ -1,6 +1,6 @@
 # Tervetuloa ekoodi-ohjelmointikoulutuksen Wikiin!
 
-## Hallintomalli
+## Hallintomalli [Hallintomalli](3K00D1---Hallintomalli)
 
 ## Ohjelmoinninperusteet
 * C#/Tools
