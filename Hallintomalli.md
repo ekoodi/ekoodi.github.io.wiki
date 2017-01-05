@@ -28,8 +28,8 @@ Tutki;
 * "Virtaus"
 
 "Älä jää jumiin":
-* Helposti jää totuttuihin kaavoihin... Kurkista aina välillä laatikon ulkopuolelle.
-* Tiedota huonoista käytännöistä ja ongelmakohdista.
+* Olet vastuussa ammattitaidosta ja kehityspolusta - pidä siitä huolta.
+* Jaa omaa osaamista.
 * Jos ei muu auta, Ajattele :)
 * "Vastuu"
 
