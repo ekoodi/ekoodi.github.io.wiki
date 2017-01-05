@@ -70,7 +70,29 @@ Toimintaympäristö määrittelee 3K00D1-ohjelman vaikuttavat tekijät ja ajurit
 
 @TODO
 
-### Kerrosarkkitehtuuri
+### Suunnittelumallit
+
+#### Kuluttaja-tuottaja
+
+![](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/cs.png)
+
+@TODO
+
+#### MVC - Model-View-Control
+
+![](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/mvc.png)
+
+@TODO
+
+#### Kerrosarkkitehtuuri
+
+Kerrokset kuvaavat ohjelmiston rakenteen loogisella tasolla (multilayer).
+
+![](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/layer.png)
+
+Tasot kuvaavat kuinka järjestelmä kokonaisuuden fyysisellä tasolla (multitier).
+
+![](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/tier.png)
 
 @TODO
 
