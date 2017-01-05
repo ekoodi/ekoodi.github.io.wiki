@@ -13,7 +13,7 @@ Periaatteet määrittelevät 3K00D1-ohjelman johtavat ajatukset ja perussäänn�
 
 Koodaajan omat motivaattorit ohjelmistotuotannossa.
 
-![Motivaattorit](https://raw.githubusercontent.com/ekoodi/ekoodi.github.io/master/governance/img/think.png) 
+![Motivaattorit](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/think.png) 
 
 [Ajattele](https://en.wikipedia.org/wiki/Thomas_J._Watson#Famous_motto): 
 * Miksi jokin malli tai teknologia on käytössä? 
