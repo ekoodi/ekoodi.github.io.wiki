@@ -11,8 +11,29 @@ Periaatteet määrittelevät 3K00D1-ohjelman johtavat ajatukset ja perussäänn�
 
 ## Ajattele, Tutki ja "Älä jää jumiin"
 
-@TODO
-Ajattele: miksi, kuinka on mahdollista...
+Koodaajan omat motivaattorit ohjelmistotuotannossa.
+
+![Motivaattorit](https://raw.githubusercontent.com/ekoodi/ekoodi.github.io/master/governance/img/think.png) 
+
+[Ajattele](https://en.wikipedia.org/wiki/Thomas_J._Watson#Famous_motto): 
+* Miksi jokin malli tai teknologia on käytössä? 
+* Miten jokin ongelma ratkaistaan?
+* Kuinka on mahdollista parantaa nykytilaa?
+* "Vapaus"
+
+Tutki;
+* Seuraa markkinoita ja mitä maailmalla tapahtuu.
+* Analysoi eri mahdollosuuksia
+* Tee uusia avauksia ja innovaatioita.
+* "Virtaus"
+
+"Älä jää jumiin":
+* Helposti jää totuttuihin kaavoihin... Kurkista aina välillä laatikon ulkopuolelle.
+* Tiedota huonoista käytännöistä ja ongelmakohdista.
+* Jos ei muu auta, Ajattele :)
+* "Vastuu"
+
+[Vapaus, virtaus ja vastuu: Sisäisen motivaation kolme tukipilaria](https://ajattelunammattilainen.fi/2012/11/28/vapaus-virtaus-ja-vastuu-sisaisen-motivaation-kolme-tukipilaria/)
 
 Tutki, tutki ja nalysoi uusia mahdollisuuksia, tekniikoita...
 
