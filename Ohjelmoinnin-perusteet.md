@@ -33,9 +33,12 @@ Julkaistu: Addison-Wesley Professional 2017
 
 Wikipedia: [C# syntaksi](https://en.wikipedia.org/wiki/C_Sharp_syntax)
 
-### Videoita
-Microsoft Virtual Academy 
+### Microsoft Virtual Academy videoita
 
 [C# Fundamentals for Absolute Beginners](https://mva.microsoft.com/en-US/training-courses/c-fundamentals-for-absolute-beginners-16169?l=Lvld4EQIC_2706218949)
 
+[Programming in C# Jump Start](https://mva.microsoft.com/en-us/training-courses/programming-in-c-jump-start-14254?l=j0iuozSfB_6900115888)
+ 
 [Introduction to ASP.NET MVC](https://mva.microsoft.com/en-us/training-courses/introduction-to-asp-net-mvc-8322?l=nKZwZ8Zy_3504984382)
+
+
