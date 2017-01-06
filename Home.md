@@ -2,7 +2,7 @@
 
 ## [Hallintomalli](Hallintomalli)
 
-## Ohjelmoinninperusteet
+## [Ohjelmoinnin perusteet] (Ohjelmoinnin perusteet)
 * C#/Tools
 
 ## Ohjelmistotuotanto
