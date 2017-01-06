@@ -78,13 +78,17 @@ Toimintaympäristö määrittelee 3K00D1-ohjelman vaikuttavat tekijät ja ajurit
 
 @TODO
 
-#### MVC - Model-View-Control
+#### MVC - Model-View-Controller
+
+[MVC Wiki](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
 
 ![](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/mvc.png)
 
 @TODO
 
 #### Kerrosarkkitehtuuri
+
+[Multitier Architecture Wiki](https://en.wikipedia.org/wiki/Multitier_architecture)
 
 Kerrokset kuvaavat ohjelmiston rakenteen loogisella tasolla (multilayer).
 
