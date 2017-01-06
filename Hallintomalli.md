@@ -28,8 +28,8 @@ Tutki;
 * "Virtaus"
 
 "Älä jää jumiin":
-* Olet vastuussa ammattitaidostasi ja kehityspolustasi.
-* Osaamisen kehittäminen pakollinen vaatimus.
+* Olet vastuussa ammattitaidostasi ja urapolustasi.
+* Osaamisen kehittäminen on pakollinen vaatimus.
 * Jos ei muu auta, Ajattele :)
 * "Vastuu"
 
