@@ -1,20 +1,25 @@
 # Ohjelmointi
 
-## Ohjelmoinninperusteet
+### Ohjelmoinninperusteet
 
-## Olio-ohjelmointi
+### Olio-ohjelmointi
 
-## JavaScript
+### JavaScript
 
-## HTML5
+### HTML5
 
-## Angular 2
+### Angular 2
 
-## Bootstrap
+### Bootstrap
 
-## ASP.NET MVC
+### ASP.NET/MVC
 
-## Node.js
+### Node.js
 
-## Tietokannat
+### Tietokannat
 
+# Ohjemistotuotanto
+
+### JIRA
+
+### Github
