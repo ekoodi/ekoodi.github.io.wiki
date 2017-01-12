@@ -1,5 +1,7 @@
 # Tervetuloa ekoodi-ohjelmointikoulutuksen Wikiin!
 
+![Koulutuksen aikataulu](https://drive.google.com/open?id=0B9FMrBLsXHRVNkxMT01JUkRpa00)
+
 ## [Hallintomalli](Hallintomalli)
 
 ## [Ohjelmoinnin perusteet] (Ohjelmoinnin perusteet)
