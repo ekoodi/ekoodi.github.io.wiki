@@ -9,7 +9,7 @@
 * Umbrello UML-mallinnus https://umbrello.kde.org/
 * Archi Arkkitehtuurimallinnus http://www.archimatetool.com/
 
-# Dokumnetaatio
+# Dokumentaatio
 * MediaWiki https://www.mediawiki.org/wiki/MediaWiki
 * Pandoc http://pandoc.org/
 * Markdown  http://daringfireball.net/projects/markdown/
