@@ -15,6 +15,6 @@
 * Markdown  http://daringfireball.net/projects/markdown/
 
 # Apuohjelmat
-* Atom Ohjelmointi https://atom.io/
-* Notepad++ Ohjelmointi https://notepad-plus-plus.org/
-* Cygwin Ohjelmointi https://www.cygwin.com/
+* Atom  https://atom.io/
+* Notepad++  https://notepad-plus-plus.org/
+* Cygwin  https://www.cygwin.com/
