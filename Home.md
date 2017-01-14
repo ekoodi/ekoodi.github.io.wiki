@@ -1,4 +1,4 @@
-# Tervetuloa ekoodi-ohjelmointikoulutuksen Wikiin!
+# Tervetuloa EKOODI-Ohjelmointikoulutuksen Wikiin!
 
 ![Koulutuksen aikataulu](https://saimia-my.sharepoint.com/personal/e310905_co_saimia_fi/_layouts/15/guestaccess.aspx?guestaccesstoken=UYlVXFzqkXuT4MosZMs6tDk3picty8LRyMAmAMnxjZk%3d&docid=0bee2828ea14d4182973e1dafd549b475&rev=1)
 
