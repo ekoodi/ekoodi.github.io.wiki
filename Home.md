@@ -26,9 +26,6 @@
 * DB (SQL Server, MySQL)
 
 ## [Työvälineet](Työvälineet)
-* JIRA, 
-* GIT
-* Wiki
 
 ## Menetelmät
 * UML
