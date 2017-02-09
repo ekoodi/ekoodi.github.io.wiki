@@ -4,6 +4,7 @@
 * Eclipse https://eclipse.org/
 * SVN https://fi.wikipedia.org/wiki/Subversion
 * GIT https://git-scm.com/
+* Intellij Idea https://www.jetbrains.com/idea/
 
 # Mallinnus
 * Umbrello UML-mallinnus https://umbrello.kde.org/
