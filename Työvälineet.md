@@ -20,3 +20,4 @@
 * Atom  https://atom.io/
 * Notepad++  https://notepad-plus-plus.org/
 * Cygwin  https://www.cygwin.com/
+* TortoiseGit https://tortoisegit.org/
