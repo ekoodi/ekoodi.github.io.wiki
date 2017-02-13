@@ -21,3 +21,6 @@
 * Notepad++  https://notepad-plus-plus.org/
 * Cygwin  https://www.cygwin.com/
 * TortoiseGit https://tortoisegit.org/
+* FlowDock https://www.flowdock.com
+
+https://www.flowdock.com/invitations/8b922626d05dffe65cbdbe78494ed6d7189f55ac
