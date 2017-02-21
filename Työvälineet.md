@@ -1,3 +1,7 @@
+# Johdanto
+
+Tällä sivulla on esitelty mitä työvälineitä EKOODI-hankkeessa käytetään.
+
 # Ohjelmistotuotanto
 * Jira  https://web2.saimia.fi/jira/
 * VisualStudio  https://www.visualstudio.com/
