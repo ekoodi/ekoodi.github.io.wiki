@@ -12,7 +12,27 @@ lorem ipsum
 -	Osallistujat perillä missä mennään. (Tekijät + muut mukana olijat).
 
 ## Heikkoudet
+-	Työntekijöiden oltava tiiviissä kommunikaatioyhteydessä.
+-	Tekijät juurtuneina omaan erikoisosaamiseen. 
+-	Riippuvaisia toisista tekijöistä/valmiista osista.
+-	Liika optimismi.
+-	Vanhan ohjelman kehittämiseen tarvitaan paljon testausta, joka sprintillä.-> vie aikaa.
+
 
 ## Mahdollisuudet
+-	Sidosryhmät saavat projektin etenemisestä tietoa n. reaaliajassa.
+-	Parantaa ihmisten välisiä suhteita, koska jokainen joutuu osallistumaan kehittämiseen.
+-	Asiakas mukana kehityksessä. -> asiakastyytyväisyys kasvaa
+-	Toistuva kaupankäynti asiakkaan kanssa.
+-	Projekti ajoissa valmis!
+-	Välitön palaute.
+
 
 ## Uhat
+-	Projektiryhmän hajoaminen.
+-	Jäsenen lähtö, uuden tekijän perehdytys.
+-	Henkilökemiat.
+-	Asiakkaan tietämättömyys ketteristä menetelmistä.
+-	Liika optimismi.
+-	Asiakkaan haluttomuus kohdata uusia asioita/toimintamalleja.
+
