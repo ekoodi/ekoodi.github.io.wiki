@@ -1,3 +1,5 @@
+# Johdanto 
+
 Hallintomalli määrittelee periaatteet ja  käytännöt, joilla kehitetään ja hallintaan 3K00D1-ohjelman ohjelmistotuotantoa ja artefakteja. Hallintomalli on ensisijaisesti tarkoitettu ohjelman sidosryhmille, mutta se on vapaasti kaikkien käytössä. Tärkein tavoite on tutustuttaa opiskelijat yleisesti ohjelmistotuotannon hallintomalliin. Hallintomalli päivitetään ja tarkennetaan jatkuvasti.
 
 Hallintomallissa hyödynnetään muita suomalaisia avoimia hallintomalleja:
