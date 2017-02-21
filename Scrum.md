@@ -1,9 +1,9 @@
 # Yleistä
+![Scrum kaavio](https://solinor.fi/wp-content/uploads/2016/05/Scrum-kaavio_sin.png)
 
 https://fi.wikipedia.org/wiki/Scrum
 
 # SWOT
-![Scrum kaavio](https://solinor.fi/wp-content/uploads/2016/05/Scrum-kaavio_sin.png)
 
 ## Vahvuudet
 -	Kehitys jaksoissa. 
