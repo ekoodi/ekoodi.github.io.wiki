@@ -4,6 +4,7 @@
 * Eclipse https://eclipse.org/
 * SVN https://fi.wikipedia.org/wiki/Subversion
 * GIT https://git-scm.com/
+* .gitignore templates https://github.com/github/gitignore
 * Intellij Idea https://www.jetbrains.com/idea/
 
 # Lokitus
