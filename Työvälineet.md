@@ -1,5 +1,5 @@
 # Ohjelmistotuotanto
-* Jira  https://www.atlassian.com/software/jira
+* Jira  https://web2.saimia.fi/jira/
 * VisualStudio  https://www.visualstudio.com/
 * Eclipse https://eclipse.org/
 * SVN https://fi.wikipedia.org/wiki/Subversion
