@@ -6,6 +6,11 @@
 * GIT https://git-scm.com/
 * Intellij Idea https://www.jetbrains.com/idea/
 
+# Lokitus
+
+* https://logging.apache.org/log4net/
+* Määrittely https://www.vahtiohje.fi/web/guest/lokit-ja-lokityypit
+
 # Mallinnus
 * Umbrello UML-mallinnus https://umbrello.kde.org/
 * Archi Arkkitehtuurimallinnus http://www.archimatetool.com/
