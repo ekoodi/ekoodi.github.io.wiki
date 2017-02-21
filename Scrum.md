@@ -1,4 +1,5 @@
-# Yleistä
+# Johdanto
+
 ![Scrum kaavio](https://solinor.fi/wp-content/uploads/2016/05/Scrum-kaavio_sin.png)
 
 Scrum on yksi ketterä ohjelmistokehityksen malli.
