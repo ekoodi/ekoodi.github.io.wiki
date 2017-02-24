@@ -10,6 +10,8 @@ Tällä sivulla on esitelty mitä työvälineitä EKOODI-hankkeessa käytetään
 * GIT https://git-scm.com/
 * .gitignore templates https://github.com/github/gitignore
 * Intellij Idea https://www.jetbrains.com/idea/
+* (Oppilasversio osoitteessa https://www.jetbrains.com/student/)
+
 
 # Lokitus
 
