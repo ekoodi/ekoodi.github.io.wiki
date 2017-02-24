@@ -18,6 +18,8 @@ https://www.nuget.org/
 
 Server: https://hub.docker.com/r/sonatype/nexus3/
 
+https://binary-repositories-comparison.github.io/
+
 # Lokitus
 
 * https://logging.apache.org/log4net/
@@ -39,6 +41,7 @@ Server: https://hub.docker.com/r/sonatype/nexus3/
 * Cygwin  https://www.cygwin.com/
 * TortoiseGit https://tortoisegit.org/
 * FlowDock https://www.flowdock.com
+* 7-Zip http://www.7-zip.org/ 
 
 Kutsu FlowDock Online chattiin
 https://www.flowdock.com/invitations/8b922626d05dffe65cbdbe78494ed6d7189f55ac
