@@ -12,6 +12,11 @@ Tällä sivulla on esitelty mitä työvälineitä EKOODI-hankkeessa käytetään
 * Intellij Idea https://www.jetbrains.com/idea/
 * (Oppilasversio osoitteessa https://www.jetbrains.com/student/)
 
+## NuGet Pakettienhallinta
+
+https://www.nuget.org/
+
+Server: https://hub.docker.com/r/sonatype/nexus3/
 
 # Lokitus
 
