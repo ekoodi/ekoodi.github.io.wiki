@@ -43,7 +43,7 @@ https://binary-repositories-comparison.github.io/
 * FlowDock https://www.flowdock.com
 * 7-Zip http://www.7-zip.org/ 
 
-# [VirtualBox](#VirtualBox)
+#VirtualBox
 
 Paketti joka sisältää VirtualBoxin ja Mint Linuxin. 7Zip unzip:
 
