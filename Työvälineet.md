@@ -43,5 +43,31 @@ https://binary-repositories-comparison.github.io/
 * FlowDock https://www.flowdock.com
 * 7-Zip http://www.7-zip.org/ 
 
+#VirtualBox
+
+Paketti joka sisältää VirtualBoxin ja Mint Linuxin. 7Zip unzip:
+
+3k00d1-box.7z.001
+https://mega.nz/#!aox3HQ5J
+!ERNSe0SZcGsLVDX-7UIx3SGgVA3qEnG-9LgnV40D0ps
+
+
+3k00d1-box.7z.002
+https://mega.nz/#!egQlGbwI
+!4QOHVxSwZrteUdgBswOemlM7tqjbL-EvgOd7KO-Bbc0
+
+3k00d1-box.7z.003
+https://mega.nz/#!3xwxBKSZ
+!K0ypTq7B5kVpCdT_lQnEsqlRGH3Rk043JOE3sE6r1jU
+
+Vaihtoehtoisesti voi ladata:
+
+* http://download.virtualbox.org/virtualbox/5.1.14/VirtualBox-5.1.14-112924-Win.exe
+* http://download.virtualbox.org/virtualbox/5.0.32/Oracle_VM_VirtualBox_Extension_Pack-5.0.32-112930.vbox-extpack
+* Mint http://ftp5.gwdg.de/pub/linux/debian/mint/stable/18.1/linuxmint-18.1-cinnamon-64bit.iso
+
+
+# FlowDock
+
 Kutsu FlowDock Online chattiin
 https://www.flowdock.com/invitations/8b922626d05dffe65cbdbe78494ed6d7189f55ac
