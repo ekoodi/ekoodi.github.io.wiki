@@ -53,9 +53,10 @@ https://binary-repositories-comparison.github.io/
 #VirtualBox
 
 ##64-bittisyys vaatii muutokset BIOS:iin:
-*Boottaa kone, siirry biosiin F1-näppäimellä.
-*Bios settingsistä Advanced - system options - 
-ja valitse 2 Virtualization -vaihtoehtoa.
+
+* Boottaa kone, siirry biosiin F1-näppäimellä.
+* Bios settingsistä Advanced - system options - 
+* ja valitse 2 Virtualization -vaihtoehtoa.
 
 ## Lataukset:
 Paketti joka sisältää VirtualBoxin ja Mint Linuxin. 7Zip unzip:
