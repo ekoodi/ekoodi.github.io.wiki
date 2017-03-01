@@ -23,10 +23,11 @@ Sama echo komennolla tiedoston loppuun
 
 #Docker-palvelin 
 
+
 ##Asennus
 
 ###Mint
-
+http://linuxbsdos.com/2016/12/13/how-to-install-docker-and-run-docker-containers-on-linux-mint-1818-1/
 <pre>
 apt-get -y update
 apt-get -y install htop aptitude vim curl wget
@@ -53,3 +54,10 @@ pip install docker-compose
 pip install setuptools
 pip install docker-compose
 </pre>
+
+##Docker oikeudet
+
+Luo ryhmä docker: `groupadd docker`
+
+Lisää käyttäjä docker ryhmään: `usermod -a -G docker kayttaja`
+
