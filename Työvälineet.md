@@ -4,6 +4,7 @@ Tällä sivulla on esitelty mitä työvälineitä EKOODI-hankkeessa käytetään
 
 # Ohjelmistotuotanto
 * Jira  https://web2.saimia.fi/jira/
+* Jira plugin Visual Studiolle https://marketplace.visualstudio.com/items?itemName=farmas.VSJira
 * VisualStudio  https://www.visualstudio.com/
 * Eclipse https://eclipse.org/
 * SVN https://fi.wikipedia.org/wiki/Subversion
