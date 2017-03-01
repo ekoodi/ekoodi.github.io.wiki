@@ -49,17 +49,23 @@ https://binary-repositories-comparison.github.io/
 Paketti joka sisältää VirtualBoxin ja Mint Linuxin. 7Zip unzip:
 
 3k00d1-box.7z.001
+
 https://mega.nz/#!aox3HQ5J
+
 !ERNSe0SZcGsLVDX-7UIx3SGgVA3qEnG-9LgnV40D0ps
 
 
 3k00d1-box.7z.002
+
 https://mega.nz/#!egQlGbwI
-!4QOHVxSwZrteUdgBswOemlM7tqjbL-EvgOd7KO-Bbc0
+
+KEY:  !4QOHVxSwZrteUdgBswOemlM7tqjbL-EvgOd7KO-Bbc0
 
 3k00d1-box.7z.003
+
 https://mega.nz/#!3xwxBKSZ
-!K0ypTq7B5kVpCdT_lQnEsqlRGH3Rk043JOE3sE6r1jU
+
+KEY:  !K0ypTq7B5kVpCdT_lQnEsqlRGH3Rk043JOE3sE6r1jU
 
 Vaihtoehtoisesti voi ladata:
 
