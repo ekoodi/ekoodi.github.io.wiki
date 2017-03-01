@@ -18,3 +18,21 @@ Ryhmä: wheel
 Sama echo komennolla tiedoston loppuun
 
 `sudo echo "%sudo ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers`
+
+#Docker
+
+##Install
+
+###Mint
+
+<pre>
+apt-get -y update
+apt-get -y install htop aptitude vim curl wget
+sudo apt-get install -y --no-install-recommends apt-transport-https ca-certificates software-properties-common
+sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'
+sudo apt update
+sudo apt install linux-image-generic linux-image-extra-virtual
+reboot
+sudo apt install docker-engine
+</pre>
