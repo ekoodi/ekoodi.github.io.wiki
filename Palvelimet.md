@@ -34,5 +34,6 @@ sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial ma
 sudo apt update
 sudo apt install linux-image-generic linux-image-extra-virtual
 reboot
+#AFTER REBOOT
 sudo apt install docker-engine
 </pre>
