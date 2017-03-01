@@ -83,7 +83,7 @@ KEY:  !K0ypTq7B5kVpCdT_lQnEsqlRGH3Rk043JOE3sE6r1jU
 Vaihtoehtoisesti voi ladata:
 
 * http://download.virtualbox.org/virtualbox/5.1.14/VirtualBox-5.1.14-112924-Win.exe
-* http://download.virtualbox.org/virtualbox/5.0.32/Oracle_VM_VirtualBox_Extension_Pack-5.0.32-112930.vbox-extpack
+* http://download.virtualbox.org/virtualbox/5.1.14/Oracle_VM_VirtualBox_Extension_Pack-5.1.14-112924.vbox-extpack
 * Mint http://ftp5.gwdg.de/pub/linux/debian/mint/stable/18.1/linuxmint-18.1-cinnamon-64bit.iso
 
 #Palvelimet
