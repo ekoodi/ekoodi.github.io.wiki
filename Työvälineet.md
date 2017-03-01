@@ -52,7 +52,7 @@ Paketti joka sisältää VirtualBoxin ja Mint Linuxin. 7Zip unzip:
 
 https://mega.nz/#!aox3HQ5J
 
-!ERNSe0SZcGsLVDX-7UIx3SGgVA3qEnG-9LgnV40D0ps
+KEY: !ERNSe0SZcGsLVDX-7UIx3SGgVA3qEnG-9LgnV40D0ps
 
 
 3k00d1-box.7z.002
