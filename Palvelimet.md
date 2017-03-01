@@ -43,3 +43,13 @@ sudo apt install docker-engine
 #TESTAUS
 sudo docker run hello-world
 </pre>
+
+###docker-compose
+
+<pre>
+apt install python-pip
+pip install --upgrade pip
+pip install docker-compose
+pip install setuptools
+pip install docker-compose
+</pre>
