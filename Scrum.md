@@ -5,6 +5,7 @@
 Scrum on yksi ketterä ohjelmistokehityksen malli.
 
 https://fi.wikipedia.org/wiki/Scrum
+https://www.itewiki.fi/opas/ketterat-menetelmat-agile-lean-ja-scrum/
 
 # SWOT
 
