@@ -13,6 +13,12 @@ Tällä sivulla on esitelty mitä työvälineitä EKOODI-hankkeessa käytetään
 * Intellij Idea https://www.jetbrains.com/idea/
 * (Oppilasversio osoitteessa https://www.jetbrains.com/student/)
 
+# FlowDock
+
+Kutsu FlowDock Online chattiin
+https://www.flowdock.com/invitations/8b922626d05dffe65cbdbe78494ed6d7189f55ac
+
+
 ## NuGet Pakettienhallinta
 
 https://www.nuget.org/
@@ -73,8 +79,10 @@ Vaihtoehtoisesti voi ladata:
 * http://download.virtualbox.org/virtualbox/5.0.32/Oracle_VM_VirtualBox_Extension_Pack-5.0.32-112930.vbox-extpack
 * Mint http://ftp5.gwdg.de/pub/linux/debian/mint/stable/18.1/linuxmint-18.1-cinnamon-64bit.iso
 
+#Palvelimet
 
-# FlowDock
+## Mikropalvelimet
 
-Kutsu FlowDock Online chattiin
-https://www.flowdock.com/invitations/8b922626d05dffe65cbdbe78494ed6d7189f55ac
+Docker 
+*https://en.wikipedia.org/wiki/Docker_(software)
+*https://www.docker.com/
