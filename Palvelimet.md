@@ -7,21 +7,23 @@
 
 # Linux
 
-## sudo user aka admin
+[VirtualBox](./Ty%C3%B6v%C3%A4lineet#virtualbox)
 
-Ryhmä: wheel
+## Pääkäyttäjäoikeudet
 
-/etc/sodoers lisäys
+Käyttäjä lisätään ryhmä: wheel
 
-`%sudo ALL=(ALL) NOPASSWD: ALL`
+Ilman salasanakyselyä:
+
+Tiedostoon /etc/sodoers lisäys `%sudo ALL=(ALL) NOPASSWD: ALL`
 
 Sama echo komennolla tiedoston loppuun
 
 `sudo echo "%sudo ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers`
 
-#Docker
+#Docker-palvelin 
 
-##Install
+##Asennus
 
 ###Mint
 
