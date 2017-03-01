@@ -61,3 +61,6 @@ Luo ryhmä docker: `groupadd docker`
 
 Lisää käyttäjä docker ryhmään: `usermod -a -G docker kayttaja`
 
+## Docker komentoja
+
+*Luo oma verkko: `sudo docker network create -d bridge verkonnimi`
