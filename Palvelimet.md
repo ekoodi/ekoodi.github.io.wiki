@@ -5,6 +5,12 @@
 
 ## MariaDB
 
+Client: 
+* https://mariadb.com/kb/en/mariadb/graphical-and-enhanced-clients/
+* https://www.heidisql.com/download.php
+
+Konfiguraatiot: https://mariadb.com/kb/en/mariadb/configuring-mariadb-with-mycnf/
+
 # Linux
 
 [VirtualBox](./Ty%C3%B6v%C3%A4lineet#virtualbox)
