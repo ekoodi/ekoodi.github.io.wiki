@@ -20,14 +20,14 @@ Vaatimukset määrittelevät tarkat vaatimukset tietojärjestelmälle. Vaatimuks
 
 ### Laadulliset vaatimukset
 
-# Arkkitehtuuri
+## Arkkitehtuuri
 
-## Toiminta-arkkitehtuuri aka Toimintaympäristö
+### Toiminta-arkkitehtuuri aka Toimintaympäristö
 
-## Informaatioarkkitehtuuri
+### Informaatioarkkitehtuuri
 
-## Järjestelmäarkkitehtuuri
+### Järjestelmäarkkitehtuuri
 
-## Teknologia-arkkitehtuuri
+### Teknologia-arkkitehtuuri
 
-## Integraatiot
+### Integraatiot
