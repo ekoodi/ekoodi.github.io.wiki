@@ -1,7 +1,11 @@
 # Määrittely
 
+JHS-suositus
 http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173/full
 
+Suunnittelutyökalu:
+
+http://www.archimatetool.com/
 
 ## Epic
 
