@@ -4,8 +4,12 @@ Hallintomalli määrittelee periaatteet ja  käytännöt, joilla kehitetään ja
 
 Hallintomallissa hyödynnetään muita suomalaisia avoimia hallintomalleja:
 * [JulkICT - Avoimen tuotteen hallinta](https://wiki.julkict.fi/julkict/projektit/avoimen-tuotteen-hallinta)
+* SAFE : http://www.scaledagileframework.com/
+
 
 Periaatteet ovat lakeja ja käytännöt pykäliä :)
+
+
 
 # Periaatteet
 
