@@ -19,6 +19,8 @@ Kuvaus mikä on tilanne, kun projekti tai hanke päättyy.
 
 ## Käyttäjätarinat - User Stories
 
+Käyttäjätarina kuvaa yhden toiminnallisuuden: _"Esimies hyväksii työntekijän poissaolot ja lomat"_
+
 Käyttäjätarinat antavat yksityikohtaisen kuvan ohjelmistotuotannon tavoitteista. Ne kuvaavat mitä yksittäiset käyttäjät tekevät esim. _"Muotitietoinen etsii uusia housuja ja tahtoo löytää ne nopeasti. Hänelle näytetään uudet Jamekset..."_. Käyttäjätarinat ovat aina loppukäyttäjän näkökulmasta. Niiden perusteella voidaan tehdä ensimmäisiä arvioita ohjelmiston koosta aka työmääristä.
 
 ## Vaatimukset
