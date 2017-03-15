@@ -134,7 +134,7 @@ Prosessit ja sidosryhmät.
 
 ### Informaatioarkkitehtuuri
 
-Käsitteet ja Master-data
+Käsitteet ja Master-data.
 
 ### Järjestelmäarkkitehtuuri
 
