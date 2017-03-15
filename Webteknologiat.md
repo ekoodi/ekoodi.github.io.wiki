@@ -29,10 +29,6 @@
 `<body></body>`<br>
 * Kaikki sivun sisältö body-tagien väliin
 
-# Luentomateriaali Webteknologia - HTML
-
-Linkki luentomateriaaliin https://youtu.be/EpD3wB2lZeU
-
 # 2. CSS
 
 * Cascading Stylesheets
@@ -63,3 +59,9 @@ TODO:
 * IntelliJ IDEA
 * Google Chrome -selain
 * Chrome Developer Tools
+
+# Luentomateriaalit videoitu 13.3.2017
+
+* Webteknologia - HTML, https://youtu.be/EpD3wB2lZeU
+* Webteknologia - CSS, https://youtu.be/wxzHg33fdVg
+* Webteknologiat - JavaScript, 
