@@ -7,7 +7,7 @@ Suunnittelutyökalu: http://www.archimatetool.com/
 
 ## Epic
 
-Ohjelmistotuotannon "isokuva" eli tarina siitä, mitä ollaan yleisellä tasolla tekemässä esim. _"Luodaan parannettu kauppapaikka joka ennakoi eri asiakasryhmien tarpeet..."_. Epicin perustella ei voida tehdä työmääräarvioita, mutta se antaa lukijalle yleiskuvan miksi ja mitä ollaan tekemässä.
+Ohjelmistotuotannon "isokuva" eli tarina siitä, mitä ollaan yleisellä tasolla tekemässä esim. _"Luodaan parannettu kauppapaikka joka ennakoi eri asiakasryhmien tarpeet..."_. Epicin perusteella ei voida tehdä työmääräarvioita, mutta se antaa lukijalle yleiskuvan miksi ja mitä ollaan tekemässä.
 
 ### Nykytilan kuvaus
 
