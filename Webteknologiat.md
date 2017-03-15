@@ -64,4 +64,4 @@ TODO:
 
 * Webteknologia - HTML, https://youtu.be/EpD3wB2lZeU
 * Webteknologia - CSS, https://youtu.be/wxzHg33fdVg
-* Webteknologiat - JavaScript, 
+* Webteknologiat - JavaScript, https://youtu.be/D9HX9UdjedQ
