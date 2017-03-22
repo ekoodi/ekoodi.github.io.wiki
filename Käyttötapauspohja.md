@@ -71,18 +71,23 @@ tallennuksen onnistumisesta.
 
 ## Poikkeukset
 
-P1
+### P1
+
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä
 näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain
 käsittelijän ruudulla.
+
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta
-niihin voidaan viitata tekstikuvauksesta.(Esim. P1)
+niihin voidaan viitata tekstikuvauksesta. (Esim. P1)
+
 Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa
 poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön.
 Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on
-mainittava.
-P2 
-2/2
+mainittava. 
+
+### P2 
+
+Voidaan lisätä ...
 
 ## Lopputulos 
 
@@ -92,15 +97,13 @@ Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
 
 ## Muut vaatimukset
 
-v1 Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten
-vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2
-v3
+* v1: Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi. Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25 sek.
+* v2:
+* v3:
 
 ## Käyttötiheys 
 
-Kuvataan, kuinka usein käyttötapausta suoritetaan..
+Kuvataan, kuinka usein käyttötapausta suoritetaan.
 Esim. Muutoksia tehdään n.100/päivässä
 
 ## Muuta 
