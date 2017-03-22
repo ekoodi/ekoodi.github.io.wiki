@@ -27,6 +27,8 @@ Server: https://hub.docker.com/r/sonatype/nexus3/
 
 https://binary-repositories-comparison.github.io/
 
+http://www.sonatype.org/nexus/category/nexus-3/
+
 # Lokitus
 
 * https://logging.apache.org/log4net/
