@@ -206,3 +206,5 @@ Järjestelmäsalkku
 Kuvataan integraatioratkaisut ja tarvittavat liittymät.
 
 http://camel.apache.org/enterprise-integration-patterns.html
+
+
