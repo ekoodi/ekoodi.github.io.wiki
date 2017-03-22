@@ -22,10 +22,34 @@ Esim. Asiakastietojen käsittelyprosessi.
 
 ## Käyttäjäroolit 
 
-Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
-*  rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
-*  rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
-*  rooli 3 esim. pääkäyttäjä Kaikki oikeudet
+Kuvataan käyttötapauksen käyttäjäroolit
+
+<table>
+  <thead>
+  <tr>
+     <th>Rooli</th>
+     <th>Kuvaus</th>
+     <th>Oikeudet</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+      <td>Rooli 1</td>
+      <td>Peruskäyttäjä</td>
+      <td>Luku</td>
+  </tr>
+  <tr>
+      <td>Rooli 2</td>
+      <td>Tehokäyttäjä</td>
+      <td>Luku/Kirjoitus</td>
+  </tr>
+  <tr>
+      <td>Rooli 3</td>
+      <td>Pääkäyttäjä</td>
+      <td>Kaikki oikeudet</td>
+  </tr>
+  </tbody>
+</table>
 
 ## Esitiedot/ehdot 
 
@@ -38,14 +62,12 @@ tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 
 ## Käyttötapauksen kuvaus
 
-1 Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-2 Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-3 Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot.
-Järjestelmä vertailee osoitetietoja.
-(P1)
-4 Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen
+1. Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
+1. Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
+1. Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja. (P1)
+1. Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen
 tallennuksen onnistumisesta.
-5
+
 
 ## Poikkeukset
 
