@@ -35,7 +35,7 @@
 + Layout
 
 ### Järjestelmät
-+ Käyttöjärjestelmä
++ [Käyttöjärjestelmä](https://fi.wikipedia.org/wiki/K%C3%A4ytt%C3%B6j%C3%A4rjestelm%C3%A4)
 + [Versionhallinta](https://github.com/)
 + [Projektinhallinta](https://jira.atlassian.com)
 + Ohjelma
