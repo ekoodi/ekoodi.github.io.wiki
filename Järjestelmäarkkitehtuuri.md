@@ -1,0 +1,2 @@
+# Ekoodi järjestelmäarkkitehtuuri
+
