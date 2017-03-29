@@ -13,3 +13,7 @@ Koulutuksen aikana olemme tutustuneet monipuolisesti erilaisiin ohjelmistokehity
 ## Jälkeen
 
 Koulutuksen päätyttyä olemme ohjelmistokehityksen ammattilaisia ja pystymme helposti omaksumaan työnantajien käyttämien järjestelmien käytön.
+
+## Note
+
+Add information about other systems, such as MOL, etc.
