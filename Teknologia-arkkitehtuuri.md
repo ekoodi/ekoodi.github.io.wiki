@@ -73,3 +73,57 @@ MySQL – MySQL on relaatiotietokantaohjelmisto.
 
 ## Työvälineet
 
+### Ohjelmistokehitysympäristöt
+
+Visual Studio 2017 – Microsoft Visual Studio on Microsoftin ohjelmankehitysympäristö, jossa voi käyttää useita ohjelmointikieliä kuten Visual Basiciä, C++:aa, C#:a ja F#:a. Välineellä voidaan tehdä esimerkiksi Windows-, web- ja mobiilisovelluksia. EDOOKI – ohjelmointikoulutuksessa on käytössä Community versio.
+
+[Visual Studio](https://www.visualstudio.com/)
+
+IntelliJ Idea – IntelliJ IDEA on Jetbrainsin kehittämä ja ylläpitämä ohjelmointiympäristö. EDOOKI – ohjelmointikoulutuksessa on käytössä Ultimate -versio.
+
+[IntelliJ IDEA](https://www.jetbrains.com/idea/)
+
+Notepad++ – Notepad++ on avoimeen lähdekoodiin pohjautuva tekstieditori ja lähdekoodieditori.
+
+[Notepad++](https://notepad-plus-plus.org/)
+
+### Projektinhallintaohjelmistot
+
+Trello – Trello on verkkopohjainen projektinhallintaohjelma.
+
+[Trello](https://trello.com/)
+
+Jira – Jira on tehtävienhallintaohjelmisto, jonka on tehnyt Atlassian, australialainen vuonna 2002 perustettu ohjelmistoyritys.
+
+[Jira](https://www.atlassian.com/software/jira)
+
+Flowdock – Flowdock on reaaliaikainen chattipalvelu, jossa voi jutella tiimiläisten kanssa sekä jakaa tiedostoja.
+
+[Flowdock](https://www.flowdock.com/)
+
+### Versionhallintatyökalut
+
+Github – GitHub on verkkosivusto, joka tarjoaa paikan Git-versionhallintaa käyttäville ohjelmakehitysprojekteille. Git itsessään on komentoriviohjelma, jolle Github tarjoaa erään graafisen käyttöliittymän. Gitin lisäksi GitHub tarjoaa projekteille toimintoja kuten bug-trakkeri, kehitystoiveet, tehtävien hallinta ja wiki.
+
+[Github](https://github.com/)
+
+TortoiseGIT –
+
+### Ohjelmointia avustavat työkalut
+
+Postman –
+
+Resharper –
+
+### Mallinnustyökalut
+
+Archi – Archi on avoimen lähdekoodin visuaalinen mallinnus ja design työkalu.
+
+[Archi](http://www.archimatetool.com/)
+
+Microsoft Outlook – 
+
+
+Microsoft Office 365 – Office 365 on tuotenimi, jota Microsoft käyttää ryhmälle ohjelmistojen ja palveluiden tilauksia. Nämä yhdessä tarjoavat tuottavuutta ohjelmistojen ja niihin liittyvien palvelujen tilaajille. Kuluttajille palvelu mahdollistaa Microsoft Officen sovellusten käytön Windows- ja MacOS ympäristöissä.
+
+[Microsoft Office](www.office.com)
