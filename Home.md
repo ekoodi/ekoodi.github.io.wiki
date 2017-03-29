@@ -3,7 +3,7 @@
 ![Koulutuksen aikataulu](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/aikataulu.jpg)
 
 
-## Koulutuksen nykytason kuvaus
+## Koulutuksen lähtötason kuvaus
 * Opiskelijoiden, 25 osallistujaa,  ohjelmisto-osaamisen lähtötaso on hyvin laaja, noviisista pro’ hon, guruja ei vielä joukossa.
 * Osaaminen on monella kapea-alaista, kokonaisuuksien tai toiminnallisia sidonnaisuuksien hallinta puutteellista
 
