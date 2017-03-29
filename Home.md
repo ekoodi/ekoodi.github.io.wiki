@@ -20,5 +20,5 @@
 * Olemme omaksuneet kurssilla opetetut tekniikat.
 
 ## Ei-toiminnalliset vaatimukset
-* verkostoituminen yrityksiin ja muiden opiskelijoiden välillä.
+* Verkostoituminen yrityksiin ja muiden opiskelijoiden välillä.
 * Se, mitä kurssilla emme ole ohjelmistotyökaluista oppineet, löytyy Googlesta ja työkavereilta!!!
