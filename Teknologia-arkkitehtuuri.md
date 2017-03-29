@@ -119,9 +119,12 @@
 
 **Resharper** – ReSharper on tuottavuuden parantamiseksi tehty työkalu Visual Studioon, jolla pyritään parantamaan kehittäjän kokemusta tarjoamalla lisäominaisuuksia mm. virheiden korjaukseen, koodin syntaksin muotoiluun ja siivoukseen sekä koodin generointiin ja optimointiin.
 
+[Resharper](https://www.jetbrains.com/resharper/)
+
 **Chrome/Chromen kehityöstyökalut** – Chrome on Googlen kehittämä ja ylläpitämä selain. EKOODI-ohjelmointikoulutuksessa, sitä käytetään sovellusten testaamiseen ja kehittämiseen.
 
-[Resharper](https://www.jetbrains.com/resharper/)
+[Chrome](https://www.google.fi/chrome/browser/desktop/)
+
 ### Mallinnustyökalut
 
 **Archi** – Archi on avoimen lähdekoodin visuaalinen mallinnus ja design työkalu.
