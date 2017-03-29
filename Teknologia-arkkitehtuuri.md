@@ -1,7 +1,7 @@
 # Teknologia-arkkitehtuuri
 
 ## Teknologiat
-**Git ** – Git on versionhallintaohjelmisto, joka on suunniteltu toimimaan hajautetusti ja mahdollisimman tehokkaasti.
+**Git** – Git on versionhallintaohjelmisto, joka on suunniteltu toimimaan hajautetusti ja mahdollisimman tehokkaasti.
 
 [Github](https://github.com/)
 
@@ -116,8 +116,9 @@
 **Postman** – Postman on GUI alusta API järjestelmien testaukseen
 [Postman](https://www.getpostman.com/)
 
-**Resharper** –
+**Resharper** – ReSharper on tuottavuuden parantamiseksi tehty työkalu Visual Studioon, jolla pyritään parantamaan kehittäjän kokemusta tarjoamalla lisäominaisuuksia mm. virheiden korjaukseen, koodin syntaksin muotoiluun ja siivoukseen sekä koodin generointiin ja optimointiin.
 
+[Resharper](https://www.jetbrains.com/resharper/)
 ### Mallinnustyökalut
 
 **Archi** – Archi on avoimen lähdekoodin visuaalinen mallinnus ja design työkalu.
