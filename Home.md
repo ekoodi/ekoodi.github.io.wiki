@@ -4,7 +4,7 @@
 
 
 ## Koulutuksen lähtötason kuvaus
-* Opiskelijoiden, 25 osallistujaa,  ohjelmisto-osaamisen lähtötaso on hyvin laaja, noviisista pro’ hon, guruja ei vielä joukossa.
+* Opiskelijoiden, 25 osallistujaa,  ohjelmisto-osaamisen lähtötaso on hyvin laaja, noviisista pro’ hon, guruja ei ole vielä joukossa.
 * Osaaminen on monella kapea-alaista, kokonaisuuksien tai toiminnallisia sidonnaisuuksien hallinta puutteellista
 
 ## Tavoitetilan kuvaus
