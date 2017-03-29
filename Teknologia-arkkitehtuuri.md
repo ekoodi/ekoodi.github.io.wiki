@@ -57,5 +57,19 @@ ASP.NET.Core 1 – ASP.NET Core on ASP.NET ohjelmistokehyksen seuraava sukupolvi
 
 [ASP.NET Core](https://www.asp.net/core)
 
+Node.js – Node.js on JavaScript kirjasto, jota käytetään serveri työkalujen ja aplikaatioiden kehittämiseen.
+
+[Node.js](https://nodejs.org/en/)
+
+### Tiedonhallintakerros ja tietokannat
+
+SQL Server –  SQL Server on Microsoftin kehittämä relaatiotietokantojen hallintajärjestelmä.
+
+[SQL Server](https://www.microsoft.com/fi-fi/sql-server/sql-server-2016)
+
+MySQL – MySQL on relaatiotietokantaohjelmisto.
+
+[MySQL](https://www.mysql.com/)
+
 ## Työvälineet
 
