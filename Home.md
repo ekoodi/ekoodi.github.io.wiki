@@ -19,6 +19,8 @@
 * Osaamme toimia osana tiimiä, käytämme yhteisiä työmenetelmiä, työkaluja ja hyödynnämme versiohallintaa.
 * Olemme omaksuneet kurssilla opetetut tekniikat.
 
+Tekniikoiden tarkempi kuvaus: https://github.com/ekoodi/ekoodi.github.io/wiki/Teknologia-arkkitehtuuri
+
 ## Ei-toiminnalliset vaatimukset
 * Verkostoituminen yrityksiin ja muiden opiskelijoiden välillä.
 * Se, mitä kurssilla emme ole ohjelmistotyökaluista oppineet, löytyy Googlesta ja työkavereilta!!!
