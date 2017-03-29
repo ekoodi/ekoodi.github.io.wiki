@@ -2,45 +2,22 @@
 
 ![Koulutuksen aikataulu](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/aikataulu.jpg)
 
-## [Hallintomalli](Hallintomalli)
+## Koulutuksen nykytason kuvaus
+* Opiskelijoiden, 25 osallistujaa,  ohjelmisto-osaamisen lähtötaso on hyvin laaja, noviisista pro’ hon, guruja ei vielä joukossa.
+* Osaaminen on monella kapea-alaista, kokonaisuuksien tai toiminnallisia sidonnaisuuksien hallinta puutteellista
 
-## [Ohjelmoinnin perusteet] (Ohjelmoinnin perusteet)
-* C#/Tools
+## Tavoitetilan kuvaus
+* Osaamisen ja tietotaidon päivitys nykyaikaisten työkalujen, tekniikoiden ja toimintaympäristöjen mukaiseksi.
+* Osaamistaso mahdollistaa laaja-alaisen työskentelyn erilaisissa ohjelmistokehityksen tehtävissä, sekä Web-kehityksen että muiden ohjelmistotuotannon tehtävien parissa. 
 
-## Ohjelmistotuotanto
-* Devops
-* SCRUM
+## Liiketoimintavaatimukset
+* Työskentely ohjelmistokehittäjänä, asiantuntijana tai yrittäjänä
+* Osaamme tehdä selkeää koodia myös kaupalliseen tarkoitukseen
 
-## Esityskerros 
-* Webteknologiat, HTML5, CSS, JavaScript
-* Webkehitystyökalut
-* Angular 2
-* Integroituminen taustapalveluihin, REST/JSON
+## Toiminnalliset vaatimukset
+* Osaamme toimia osana tiimiä, hyödyntää yhteisiä työmenetelmiä, työkaluja ja hyödynnämme versiohallintaa
+* Olemme omaksuneet kurssilla opetetut tekniikat
 
-## Sovellus- ja liiketoimintakerros 
-* ASP.NET/MVC, NET.CORE 1
-* Node.js
-* REST -rajapinta
-
-## Tiedonhallintakerros ja tietokannat
-* DB (SQL Server, MySQL)
-
-## [Työvälineet](Työvälineet)
-
-## Menetelmät
-* UML
-* Suunnittelumallit
-* Kerrosarkkitehtuuri
-* MVC
-
-## Arkkitehtuurit
-
-## Integraatiot
-
-## Oppimisympäristö ja -menetelmät
-
-## Kirjallisuus
-
-@TODO
-
-* NN 
+## Ei-toiminnalliset vaatimukset
+* verkostoituminen yrityksiin ja muiden opiskelijoiden välillä
+* Se, mitä kurssilla emme ole ohjelmistotyökaluista oppineet, löytyy Googlesta ja työkavereilta!!!
