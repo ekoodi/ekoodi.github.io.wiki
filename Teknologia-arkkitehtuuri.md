@@ -113,7 +113,7 @@
 
 ### Ohjelmointia avustavat työkalut
 
-**Postman** – Postman on GUI alusta API järjestelmien testaukseen
+**Postman** – Postman on graafinen käyttöliitymä API järjestelmien testaukseen.
 [Postman](https://www.getpostman.com/)
 
 **Resharper** – ReSharper on tuottavuuden parantamiseksi tehty työkalu Visual Studioon, jolla pyritään parantamaan kehittäjän kokemusta tarjoamalla lisäominaisuuksia mm. virheiden korjaukseen, koodin syntaksin muotoiluun ja siivoukseen sekä koodin generointiin ja optimointiin.
