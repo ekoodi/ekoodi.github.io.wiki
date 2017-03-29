@@ -5,20 +5,20 @@
 
 ## Koulutuksen lähtötason kuvaus
 * Opiskelijoiden, 25 osallistujaa,  ohjelmisto-osaamisen lähtötaso on hyvin laaja, noviisista pro’ hon, guruja ei ole vielä joukossa.
-* Osaaminen on monella kapea-alaista, kokonaisuuksien tai toiminnallisia sidonnaisuuksien hallinta puutteellista
+* Osaaminen on monella kapea-alaista, kokonaisuuksien tai toiminnallisia sidonnaisuuksien hallinta puutteellista.
 
 ## Tavoitetilan kuvaus
 * Osaamisen ja tietotaidon päivitys nykyaikaisten työkalujen, tekniikoiden ja toimintaympäristöjen mukaiseksi.
 * Osaamistaso mahdollistaa laaja-alaisen työskentelyn erilaisissa ohjelmistokehityksen tehtävissä, sekä Web-kehityksen että muiden ohjelmistotuotannon tehtävien parissa. 
 
 ## Liiketoimintavaatimukset
-* Työskentely ohjelmistokehittäjänä, asiantuntijana tai yrittäjänä
-* Osaamme tehdä selkeää koodia myös kaupalliseen tarkoitukseen
+* Työskentely ohjelmistokehittäjänä, asiantuntijana tai yrittäjänä.
+* Osaamme tehdä selkeää koodia myös kaupalliseen tarkoitukseen.
 
 ## Toiminnalliset vaatimukset
-* Osaamme toimia osana tiimiä, käytämme yhteisiä työmenetelmiä, työkaluja ja hyödynnämme versiohallintaa
-* Olemme omaksuneet kurssilla opetetut tekniikat
+* Osaamme toimia osana tiimiä, käytämme yhteisiä työmenetelmiä, työkaluja ja hyödynnämme versiohallintaa.
+* Olemme omaksuneet kurssilla opetetut tekniikat.
 
 ## Ei-toiminnalliset vaatimukset
-* verkostoituminen yrityksiin ja muiden opiskelijoiden välillä
+* verkostoituminen yrityksiin ja muiden opiskelijoiden välillä.
 * Se, mitä kurssilla emme ole ohjelmistotyökaluista oppineet, löytyy Googlesta ja työkavereilta!!!
