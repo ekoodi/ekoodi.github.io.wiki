@@ -1,7 +1,7 @@
 # Teknologia-arkkitehtuuri
 
 ## Teknologiat
-**Git **– Git on versionhallintaohjelmisto, joka on suunniteltu toimimaan hajautetusti ja mahdollisimman tehokkaasti.
+**Git ** – Git on versionhallintaohjelmisto, joka on suunniteltu toimimaan hajautetusti ja mahdollisimman tehokkaasti.
 
 [Github](https://github.com/)
 
@@ -11,11 +11,11 @@
 
 ### Web-teknologiat
 
-**HTML5 **– HTML5-kieli on uusi versio verkkosivujen tekemiseen yleisesti käytetystä HTML-merkintäkielestä. 
+**HTML5 ** – HTML5-kieli on uusi versio verkkosivujen tekemiseen yleisesti käytetystä HTML-merkintäkielestä. 
 
 [HTML 5](https://www.w3.org/TR/html5/)
 
-**CSS3 **– CSS, eli Cascading Style Sheets (kaskadiset tyyliohjeet) on tyyliohjeiden laji, jolla internetsivuille voidaan tehdä erilaisia tyylejä, kuten muuttaa tekstin väriä, taustaväriä, elementtien koko yms. CSS3 on uusin standardi.
+**CSS3 ** – CSS, eli Cascading Style Sheets (kaskadiset tyyliohjeet) on tyyliohjeiden laji, jolla internetsivuille voidaan tehdä erilaisia tyylejä, kuten muuttaa tekstin väriä, taustaväriä, elementtien koko yms. CSS3 on uusin standardi.
 
 [CSS3](https://www.w3.org/Style/CSS/)
 
@@ -23,7 +23,7 @@
 
 [JavaScript](https://www.javascript.com/)
 
-**Jquery **– jQuery on kaikille selaimille tarkoitettu ilmainen, avoimen lähdekoodin JavaScript-kirjasto. jQueryn syntaksi on tehty mahdollisimman helposti ymmärrettäväksi. jQuery sopii esimerkiksi toimintojen käsittelyyn, animaatioiden tekemiseen sekä DOM-elementtien valitsemiseen.
+**Jquery ** – jQuery on kaikille selaimille tarkoitettu ilmainen, avoimen lähdekoodin JavaScript-kirjasto. jQueryn syntaksi on tehty mahdollisimman helposti ymmärrettäväksi. jQuery sopii esimerkiksi toimintojen käsittelyyn, animaatioiden tekemiseen sekä DOM-elementtien valitsemiseen.
 
 [Jquery](https://jquery.com/)
 
@@ -35,7 +35,7 @@
 
 [Angular](https://angular.io/)
 
-**REST **– REST (Representational State Transfer) on HTTP-protokollaan perustuva arkkitehtuurimalli ohjelmointirajapintojen toteuttamiseen.
+**REST ** – REST (Representational State Transfer) on HTTP-protokollaan perustuva arkkitehtuurimalli ohjelmointirajapintojen toteuttamiseen.
 
 [Rest Api Tutorial](http://www.restapitutorial.com/lessons/whatisrest.html)
 
@@ -67,7 +67,7 @@
 
 [SQL Server](https://www.microsoft.com/fi-fi/sql-server/sql-server-2016)
 
-**MySQL **– MySQL on relaatiotietokantaohjelmisto.
+**MySQL ** – MySQL on relaatiotietokantaohjelmisto.
 
 [MySQL](https://www.mysql.com/)
 
@@ -89,7 +89,7 @@
 
 ### Projektinhallintaohjelmistot
 
-**Trello **– Trello on verkkopohjainen projektinhallintaohjelma.
+**Trello ** – Trello on verkkopohjainen projektinhallintaohjelma.
 
 [Trello](https://trello.com/)
 
@@ -97,29 +97,29 @@
 
 [Jira](https://www.atlassian.com/software/jira)
 
-**Flowdock **– Flowdock on reaaliaikainen chattipalvelu, jossa voi jutella tiimiläisten kanssa sekä jakaa tiedostoja.
+**Flowdock ** – Flowdock on reaaliaikainen chattipalvelu, jossa voi jutella tiimiläisten kanssa sekä jakaa tiedostoja.
 
 [Flowdock](https://www.flowdock.com/)
 
 ### Versionhallintatyökalut
 
-**Github **– GitHub on verkkosivusto, joka tarjoaa paikan Git-versionhallintaa käyttäville ohjelmakehitysprojekteille. Git itsessään on komentoriviohjelma, jolle Github tarjoaa erään graafisen käyttöliittymän. Gitin lisäksi GitHub tarjoaa projekteille toimintoja kuten bug-trakkeri, kehitystoiveet, tehtävien hallinta ja wiki.
+**Github ** – GitHub on verkkosivusto, joka tarjoaa paikan Git-versionhallintaa käyttäville ohjelmakehitysprojekteille. Git itsessään on komentoriviohjelma, jolle Github tarjoaa erään graafisen käyttöliittymän. Gitin lisäksi GitHub tarjoaa projekteille toimintoja kuten bug-trakkeri, kehitystoiveet, tehtävien hallinta ja wiki.
 
 [Github](https://github.com/)
 
-**TortoiseGIT **– TortoiseGit on Windows Shell käyttöliittymä Git versionhallintajärjestelmään.
+**TortoiseGIT ** – TortoiseGit on Windows Shell käyttöliittymä Git versionhallintajärjestelmään.
 
 [TortoiseGIT](https://tortoisegit.org/)
 
 ### Ohjelmointia avustavat työkalut
 
-**Postman **–
+**Postman ** –
 
-**Resharper **–
+**Resharper ** –
 
 ### Mallinnustyökalut
 
-**Archi **– Archi on avoimen lähdekoodin visuaalinen mallinnus ja design työkalu.
+**Archi ** – Archi on avoimen lähdekoodin visuaalinen mallinnus ja design työkalu.
 
 [Archi](http://www.archimatetool.com/)
 
