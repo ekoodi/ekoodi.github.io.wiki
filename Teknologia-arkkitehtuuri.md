@@ -119,6 +119,8 @@
 
 **Resharper** – ReSharper on tuottavuuden parantamiseksi tehty työkalu Visual Studioon, jolla pyritään parantamaan kehittäjän kokemusta tarjoamalla lisäominaisuuksia mm. virheiden korjaukseen, koodin syntaksin muotoiluun ja siivoukseen sekä koodin generointiin ja optimointiin.
 
+**Chrome/Chromen kehityöstyökalut** – Chrome on Googlen kehittämä ja ylläpitämä selain. EKOODI-ohjelmointikoulutuksessa, sitä käytetään sovellusten testaamiseen ja kehittämiseen.
+
 [Resharper](https://www.jetbrains.com/resharper/)
 ### Mallinnustyökalut
 
