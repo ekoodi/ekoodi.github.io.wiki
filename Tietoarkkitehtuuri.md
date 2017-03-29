@@ -1,5 +1,3 @@
-Kuvataan opiskeluun liittyvät käsitteet, termit sekä mahdolliset tietovarannot joissa ko tietoja sijaitsee.
-
 # Ekoodi-koulutuksen käsitteet
 
 ###  Ohjelmointi
@@ -16,7 +14,10 @@ Kuvataan opiskeluun liittyvät käsitteet, termit sekä mahdolliset tietovaranno
 + Namespace
 + Metodi
 + Algoritmi
-+ Lähdekoodi
++ Lähdekoodi<br>
+
+[W3Schools](https://www.w3schools.com)<br>
+[Visual Studio](https://www.visualstudio.com/)
 
 ### Ohjelmistotuotanto
 + Testaus
@@ -26,9 +27,8 @@ Kuvataan opiskeluun liittyvät käsitteet, termit sekä mahdolliset tietovaranno
 + SCRUM
 
 ### Tietoturva
-+ VAHTI <br>https://github.com/ekoodi/ekoodi.github.io/wiki/VAHTI-ohjeet
-+ Kyberturva
-
++ [VAHTI-ohjeet](https://www.vahtiohje.fi/web/guest)
++ [Kyberturva](https://www.viestintavirasto.fi/kyberturvallisuus.html)
 
 ### Tyyli
 + Merkkauskieli/ Kuvauskieli (HTML)
@@ -36,13 +36,13 @@ Kuvataan opiskeluun liittyvät käsitteet, termit sekä mahdolliset tietovaranno
 
 ### Järjestelmät
 + Käyttöjärjestelmä
-+ Versionhallinta
-+ Projektinhallinta
++ [Versionhallinta](https://github.com/)
++ [Projektinhallinta](https://jira.atlassian.com)
 + Ohjelma
-+ Selain
++ [Selain](https://www.google.fi/chrome/browser/desktop/index.html)
 
 ### Tietoliikenne
 + Pilvi ja pilvipalvelu
 + Mobiili ja mobiiliverkko
-+ Internet
-+ Palvelin
++ [Internet](https://internet.com/)
++ Web-palvelin
