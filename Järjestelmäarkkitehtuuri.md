@@ -1,6 +1,6 @@
 # Ekoodi järjestelmäarkkitehtuuri
 
-![Ekoodi systems architecture](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/eekodi-systems-architecture.jpg)
+![Ekoodi systems architecture](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/ekoodi-systems-architecture.jpg)
 
 ## Ennen
 
