@@ -75,7 +75,7 @@
 
 ### Ohjelmistokehitysympäristöt
 
-**Visual Studio 2017** – Microsoft Visual Studio on Microsoftin ohjelmankehitysympäristö, jossa voi käyttää useita ohjelmointikieliä kuten Visual Basiciä, C++:aa, C#:a ja F#:a. Välineellä voidaan tehdä esimerkiksi Windows-, web- ja mobiilisovelluksia. EDOOKI – ohjelmointikoulutuksessa on käytössä Community versio.
+**Visual Studio 2017** – Microsoft Visual Studio on Microsoftin ohjelmankehitysympäristö, jossa voi käyttää useita ohjelmointikieliä kuten Visual Basiciä, C++:aa, C#:a ja F#:a. Välineellä voidaan tehdä esimerkiksi Windows-, web- ja mobiilisovelluksia. EKOODI – ohjelmointikoulutuksessa on käytössä Community versio.
 
 [Visual Studio](https://www.visualstudio.com/)
 
