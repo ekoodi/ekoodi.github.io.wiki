@@ -1,7 +1,8 @@
 # Tervetuloa EKOODI-Ohjelmointikoulutuksen Wikiin!
 
-![Koulutuksen aikataulu](https://github.com/ekoodi/ekoodi.github.io/blob/master/governance/img/aikataulu.jpg)
+## Koulutuksen rakenne
 
+![Koulutuksen rakenne](https://github.com/ekoodi/ekoodi.github.io/blob/master/assets/ekoodi-structure.png)
 
 ## Koulutuksen lähtötason kuvaus
 * Opiskelijoiden, 25 osallistujaa,  ohjelmisto-osaamisen lähtötaso on hyvin laaja, noviisista pro’ hon, guruja ei ole vielä joukossa.
